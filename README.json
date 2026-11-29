@@ -21,7 +21,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -46,7 +46,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -71,7 +71,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -96,7 +96,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -121,7 +121,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -146,7 +146,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -171,7 +171,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -196,7 +196,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23590,
+                "stars": 23592,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -221,7 +221,7 @@
                 "open_issues": 76,
                 "owner": "android",
                 "repo": "sunflower",
-                "stars": 17729,
+                "stars": 17728,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:34:15.299Z"
@@ -242,7 +242,7 @@
                 "open_issues": 572,
                 "owner": "Shabinder",
                 "repo": "SpotiFlyer",
-                "stars": 11338,
+                "stars": 11335,
                 "topics": [
                   "album-downloader",
                   "albums",
@@ -283,7 +283,7 @@
                 "open_issues": 38,
                 "owner": "Gurupreet",
                 "repo": "ComposeCookBook",
-                "stars": 6895,
+                "stars": 6894,
                 "topics": [
                   "android",
                   "android-ui",
@@ -314,7 +314,7 @@
                 "open_issues": 0,
                 "owner": "chrisbanes",
                 "repo": "tivi",
-                "stars": 6712,
+                "stars": 6711,
                 "topics": [
                   "android-application",
                   "jetpack-compose",
@@ -338,11 +338,11 @@
                 "id": 229625157,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T21:41:39Z",
-                "open_issues": 12,
+                "last_commit": "2026-11-28T12:33:52Z",
+                "open_issues": 13,
                 "owner": "joreilly",
                 "repo": "PeopleInSpace",
-                "stars": 3444,
+                "stars": 3443,
                 "topics": [
                   "android",
                   "compose-desktop",
@@ -665,7 +665,7 @@
                 "open_issues": 10,
                 "owner": "hitherejoe",
                 "repo": "minimise",
-                "stars": 442,
+                "stars": 443,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:34:15.299Z"
@@ -1606,7 +1606,7 @@
                     "id": 485908521,
                     "language": "Kotlin",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-22T15:49:01Z",
+                    "last_commit": "2026-11-28T14:47:34Z",
                     "open_issues": 56,
                     "owner": "savvasdalkitsis",
                     "repo": "uhuruphotos-android",
@@ -1632,7 +1632,7 @@
                 "id": 485908521,
                 "language": "Kotlin",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-22T15:49:01Z",
+                "last_commit": "2026-11-28T14:47:34Z",
                 "open_issues": 56,
                 "owner": "savvasdalkitsis",
                 "repo": "uhuruphotos-android",
@@ -1701,7 +1701,7 @@
                 "language": "Kotlin",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-22T17:42:49Z",
-                "open_issues": 26,
+                "open_issues": 28,
                 "owner": "IReaderorg",
                 "repo": "IReader",
                 "stars": 1007,
@@ -1787,7 +1787,7 @@
                 "open_issues": 6,
                 "owner": "MindorksOpenSource",
                 "repo": "Jetpack-Compose-WhatsApp-Clone",
-                "stars": 668,
+                "stars": 669,
                 "topics": [
                   "compose",
                   "compose-tutorial",
@@ -2040,7 +2040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T10:49:41.535Z",
+    "last_updated": "2026-11-29T10:56:11.517Z",
     "original_repository_info": {
       "archived": false,
       "description": "👓 A curated list of awesome Jetpack Compose android apps by open-source contributors.",
@@ -2049,7 +2049,7 @@
       "language": "Kotlin",
       "license": null,
       "last_commit": "2024-07-25T13:30:32Z",
-      "open_issues": 14,
+      "open_issues": 15,
       "owner": "androiddevnotes",
       "repo": "awesome-jetpack-compose-android-apps",
       "stars": 1534,
