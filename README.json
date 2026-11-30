@@ -21,7 +21,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -46,7 +46,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -71,7 +71,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -96,7 +96,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -121,7 +121,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -146,7 +146,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -171,7 +171,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -196,7 +196,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23592,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -239,10 +239,10 @@
                 "language": "Kotlin",
                 "license": "GPL-3.0",
                 "last_commit": "2024-10-06T22:16:49Z",
-                "open_issues": 572,
+                "open_issues": 571,
                 "owner": "Shabinder",
                 "repo": "SpotiFlyer",
-                "stars": 11335,
+                "stars": 11337,
                 "topics": [
                   "album-downloader",
                   "albums",
@@ -283,7 +283,7 @@
                 "open_issues": 38,
                 "owner": "Gurupreet",
                 "repo": "ComposeCookBook",
-                "stars": 6894,
+                "stars": 6895,
                 "topics": [
                   "android",
                   "android-ui",
@@ -314,7 +314,7 @@
                 "open_issues": 0,
                 "owner": "chrisbanes",
                 "repo": "tivi",
-                "stars": 6711,
+                "stars": 6710,
                 "topics": [
                   "android-application",
                   "jetpack-compose",
@@ -383,7 +383,7 @@
                 "open_issues": 12,
                 "owner": "PatilShreyas",
                 "repo": "NotyKT",
-                "stars": 1771,
+                "stars": 1770,
                 "topics": [
                   "android",
                   "api",
@@ -1610,7 +1610,7 @@
                     "open_issues": 56,
                     "owner": "savvasdalkitsis",
                     "repo": "uhuruphotos-android",
-                    "stars": 414,
+                    "stars": 413,
                     "topics": [
                       "android",
                       "android-app",
@@ -1636,7 +1636,7 @@
                 "open_issues": 56,
                 "owner": "savvasdalkitsis",
                 "repo": "uhuruphotos-android",
-                "stars": 414,
+                "stars": 413,
                 "topics": [
                   "android",
                   "android-app",
@@ -2040,7 +2040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T10:56:11.517Z",
+    "last_updated": "2026-11-30T12:13:55.862Z",
     "original_repository_info": {
       "archived": false,
       "description": "👓 A curated list of awesome Jetpack Compose android apps by open-source contributors.",
