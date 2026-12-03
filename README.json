@@ -21,7 +21,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -46,7 +46,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -71,7 +71,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -96,7 +96,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -121,7 +121,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -146,7 +146,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -171,7 +171,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -196,7 +196,7 @@
                 "open_issues": 10,
                 "owner": "android",
                 "repo": "compose-samples",
-                "stars": 23594,
+                "stars": 23596,
                 "topics": [
                   "android",
                   "jetpack-compose",
@@ -283,7 +283,7 @@
                 "open_issues": 38,
                 "owner": "Gurupreet",
                 "repo": "ComposeCookBook",
-                "stars": 6895,
+                "stars": 6894,
                 "topics": [
                   "android",
                   "android-ui",
@@ -314,7 +314,7 @@
                 "open_issues": 0,
                 "owner": "chrisbanes",
                 "repo": "tivi",
-                "stars": 6710,
+                "stars": 6711,
                 "topics": [
                   "android-application",
                   "jetpack-compose",
@@ -1704,7 +1704,7 @@
                 "open_issues": 28,
                 "owner": "IReaderorg",
                 "repo": "IReader",
-                "stars": 1007,
+                "stars": 1006,
                 "topics": [
                   "android",
                   "compose",
@@ -1787,7 +1787,7 @@
                 "open_issues": 6,
                 "owner": "MindorksOpenSource",
                 "repo": "Jetpack-Compose-WhatsApp-Clone",
-                "stars": 669,
+                "stars": 670,
                 "topics": [
                   "compose",
                   "compose-tutorial",
@@ -1888,7 +1888,7 @@
                 "open_issues": 1,
                 "owner": "SimformSolutionsPvtLtd",
                 "repo": "SSJetPackComposeProgressButton",
-                "stars": 328,
+                "stars": 327,
                 "topics": [
                   "android",
                   "animation",
@@ -2040,7 +2040,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:51:40.592Z",
+    "last_updated": "2026-12-03T01:00:43.605Z",
     "original_repository_info": {
       "archived": false,
       "description": "👓 A curated list of awesome Jetpack Compose android apps by open-source contributors.",
